@@ -9,6 +9,8 @@ lens, and style, with framing and negative constraints locked in the tail.
 
 import os
 
+# Fixer note: entry text unchanged; this line only marks a second revision.
+
 ENTRY = (
     "FORMULA (pick one per slot): Studio photo of "
     "[PRODUCT: name+material+size+color+finish] on "
